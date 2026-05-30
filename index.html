@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Interactive Tabs</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="bg-gray-100">
+    <main class="grid place-items-center">
+        <section id="tabs" class="bg-white px-10 py-6 space-y-8">
+            <div>
+                <ol class="list-none">
+                    <li class="inline px-3">
+                        <button class="tab-btn cursor-pointe p-2 active" data-tab="1">First Tab</button>
+                    </li>
+                    <li class="inline px-3"><button class="tab-btn cursor-pointer p-2" data-tab="2">Second Tab</button>
+                    </li>
+                    <li class="inline px-3"><button class="tab-btn cursor-pointer p-2" data-tab="3">Third Tab</button>
+                    </li>
+                    <li class="inline px-3"><button class="tab-btn cursor-pointer p-2" data-tab="4">Fourth Tab</button>
+                    </li>
+                </ol>
+            </div>
+            <!-- All tab contents -->
+            <div class="text-white tab-contents">
+                <div id="content_1" class="tab-content active">
+                    <p class="text-center p-8">First Tab content to be displayed here</p>
+                </div>
+                <div id="content_2" class="tab-content">
+                    <p class="text-center p-8">Second Tab content to be displayed here</p>
+                </div>
+                <div id="content_3" class="tab-content">
+                    <p class="text-center p-8">Third Tab content to be displayed here</p>
+                </div>
+                <div id="content_4" class="tab-content">
+                    <p class="text-center p-8">Fourth Tab content to be displayed here</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+.tab-btn:hover{
+    border-bottom: 1px solid black;
+}
+
+.tab-btn.active{
+    border-bottom: 1px solid black;
+}
+
+div.tab-contents .tab-content{
+    background-color: black;
+    padding: 2rem;
+    display: none;
+}
+
+div.tab-contents .tab-content.active{
+    display: block;
+}
